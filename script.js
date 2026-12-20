@@ -6,7 +6,7 @@
     // ==========================================
 
     // Local Server
-    const API_BASE = "http://127.0.0.1:8000";
+    const API_BASE = "https://mansik-santulan-score-la00.onrender.com";
 
     // Render Server
     // const API_BASE = "https://mansik-santulan-score-suyq.onrender.com";
